@@ -644,7 +644,12 @@ class Handler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path.rstrip("/")
         if path not in ("/mcp", "/sse"):
             return self.send(405, {"error": "use GET"}, headers=[("Allow", "GET")])
-        size = int(self.headers.get("Content-Length") or 0)
+        try:  # a Content-Length not a whole number, or below 0, is no body: never a dropped answer nor a thread held by read(-1)
+            size = int(self.headers.get("Content-Length") or 0)
+        except ValueError:
+            size = -1
+        if size < 0:
+            return self.send(400, error_message(message_id=None, code=PARSE_ERROR, text="Content-Length must be a whole number, 0 or more"))
         if size > 1_000_000:
             return self.send(413, error_message(message_id=None, code=INVALID_REQUEST, text="too big"))
         try:
