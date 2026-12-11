@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.infracircle/infracircle",
+  "title": "infracircle: bare metal server prices",
+  "description": "Find the best bare metal server: prices, specs, locations and provider ratings of dedicated servers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://infracircle.dev",
+  "repository": {"url": "https://github.com/waynehamadi/infracircle-mcp", "source": "github"},
+  "remotes": [{"type": "streamable-http", "url": "https://infracircle.dev/mcp"}]
+}
