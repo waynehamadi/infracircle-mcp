@@ -65,7 +65,7 @@ SERVER_INFO = {
     "version": VERSION,
     "description": "Find the best bare metal server: prices, specs, locations and provider ratings of dedicated servers from thousands of providers.",
     "websiteUrl": SITE,
-    "icons": [{"src": f"{SITE}/favicon.png", "mimeType": "image/png", "sizes": ["512x512"]}],
+    "icons": [{"src": f"{SITE}/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"]}],
 }
 
 PARSE_ERROR, INVALID_REQUEST, METHOD_NOT_FOUND, INVALID_PARAMS = -32700, -32600, -32601, -32602
