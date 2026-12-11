@@ -3,8 +3,25 @@
   "name": "dev.infracircle/infracircle",
   "title": "infracircle: bare metal server prices",
   "description": "Find the best bare metal server: prices, specs, locations and provider ratings of dedicated servers.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "websiteUrl": "https://infracircle.dev",
-  "repository": {"url": "https://github.com/waynehamadi/infracircle-mcp", "source": "github"},
-  "remotes": [{"type": "streamable-http", "url": "https://infracircle.dev/mcp"}]
+  "icons": [
+    {
+      "src": "https://infracircle.dev/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/waynehamadi/infracircle-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://infracircle.dev/mcp"
+    }
+  ]
 }

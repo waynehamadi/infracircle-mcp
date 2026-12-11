@@ -4,7 +4,7 @@ Find the best bare metal server from your AI assistant. [infracircle](https://in
 of providers with their monthly price, CPU, cores, RAM, storage, transfer, location, and each provider's rating and reliability. This
 server lets Claude, Cursor, VS Code or any MCP client search them.
 
-**URL:** `https://infracircle.dev/mcp` (Streamable HTTP). No key, no account.
+**URL:** `https://infracircle.dev/mcp` (Streamable HTTP). No key, no account. Docs: https://infracircle.dev/docs/mcp
 
 ## Add it
 
@@ -29,7 +29,7 @@ Each server comes with its price a month in US dollars and in its own currency, 
 ## The API
 
 The same searches without MCP: `GET https://infracircle.dev/api/v1/servers?min_cores=16&min_ram_gb=128&regions=Europe&max_price_usd=200`
-and `GET https://infracircle.dev/api/v1/providers/<name>`. OpenAPI spec: https://infracircle.dev/api/v1/openapi.json
+and `GET https://infracircle.dev/api/v1/providers/<name>`. OpenAPI spec: https://infracircle.dev/api/v1/openapi.json. Docs: https://infracircle.dev/docs/api
 
 ## The code
 
